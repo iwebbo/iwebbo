@@ -73,6 +73,7 @@ Engineer/DevOps from 15+ years - Automation - AI Learning - AI Automation
 
 | Project | Description |
 |---------|-------------|
+| [Win-Optimizer](https://github.com/iwebbo/Win-Optimizer) | A native, single-file Windows tool to see what your PC is really doing and clean it up safely. Audit network flows, processes and applications (native vs third-party), live CPU/RAM per application, temp folders and caches, TLS/SSL (Schannel) configuration and system information — then apply a reversible cleanup of useless services, telemetry tasks and outbound flows. Windows Update is never touched |
 | [AgentRAG.io](https://github.com/iwebbo/AgentRAG.io) | Enterprise-grade RAG & Agent MCP platform with multi-provider LLM support, document intelligence, and real-time streaming & Agent & Scheduler & LLMJudge |
 | [LLMJudge](https://github.com/iwebbo/LLMJudge) | Answer verification - LLMJudge Every chat and RAG chat answer is checked before or after delivery  |
 | [DocVector.io](https://github.com/iwebbo/DocVector) | Create and upload your documents into Opensearch |
